@@ -1,1 +1,1 @@
-# Terraform_ToDo_App_Infra
+# terraform-todoapp-infra
