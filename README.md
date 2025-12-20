@@ -128,3 +128,8 @@ This folder contains the configuration specifically for the **Development Enviro
 * Do not manually edit resources in the Azure Portal; always use Terraform code here.
 * Ensure you run `terraform destroy` if you are done testing to save costs.
 ```
+
+
+👨‍💻 Author
+  **Anmol Sharma**  
+🔗 [LinkedIn](https://www.linkedin.com/in/anmol-sharma-7b3506246/)
