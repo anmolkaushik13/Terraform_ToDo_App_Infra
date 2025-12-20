@@ -105,4 +105,26 @@ module "aks" {
   # ...
 }
 
+---
+
+### 3. 🌍 Environment Specific `environments/dev/README.md`
+*Place this inside `environments/dev/` (and a similar one for prod).*
+
+```markdown
+# 🛠️ Development Environment (Dev)
+
+This folder contains the configuration specifically for the **Development Environment**.
+
+## 📝 Configuration
+* **Region:** East US (Example)
+* **Performance:** Standard Tiers (Cost-optimized)
+* **State File:** Local or Remote (dev.tfstate)
+
+## 📄 File Overview
+* **`main.tf`**: The "Root Module" for Dev. It calls the modules from `../../modules/` and passes dev-specific variables (e.g., node_count = 1).
+* **`provider.tf`**: Configures the Azure Provider and Backend.
+
+## ⚠️ Important
+* Do not manually edit resources in the Azure Portal; always use Terraform code here.
+* Ensure you run `terraform destroy` if you are done testing to save costs.
 ```
